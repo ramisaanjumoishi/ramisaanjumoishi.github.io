@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing Samples | Ramisa Anjum</title>
+<meta name="description" content="Case studies, product pages, service pages, landing pages, SaaS guides and Excel tutorials written by Ramisa Anjum.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#190f17;--bg2:#221520;--card:#2a1a27;--ink:#fbeff3;--muted:#c4a3b3;
+  --line:rgba(255,200,225,.11);--accent:#f08fb0;--accent2:#ffc2d6;--glow:rgba(240,143,176,.2);--onacc:#2a0f1c;
+  --sans:"Space Grotesk",system-ui,sans-serif;--serif:"Instrument Serif",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+}
+[data-theme="light"]{
+  --bg:#fff6f9;--bg2:#ffe9f1;--card:#ffffff;--ink:#3a1f2d;--muted:#8a6677;
+  --line:rgba(120,40,80,.12);--accent:#d4577f;--accent2:#e98aa9;--glow:rgba(212,87,127,.15);--onacc:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--sans);overflow-x:clip;transition:background .3s,color .3s}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(700px 420px at 85% -5%,var(--glow),transparent 70%),
+             radial-gradient(600px 400px at 0% 45%,var(--glow),transparent 70%);}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 15%,#000 20%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 15%,#000 20%,transparent 75%);}
+a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 .95rem var(--mono);letter-spacing:.08em}.logo span{color:var(--accent)}
+.links{display:flex;gap:22px;align-items:center}
+.links a{font:500 .88rem var(--sans);color:var(--muted);transition:color .2s}
+.links a:hover{color:var(--accent)}
+.tbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 .8rem var(--mono);
+  padding:7px 14px;border-radius:999px;cursor:pointer;transition:border-color .2s}
+.tbtn:hover{border-color:var(--accent)}
+@media(max-width:700px){.links a.hide-s{display:none}}
+
+/* Head */
+.head{padding:70px 0 26px}
+.scene{font:500 .74rem var(--mono);letter-spacing:.14em;color:var(--accent);margin-bottom:14px;text-transform:uppercase}
+.scene::before{content:"";display:inline-block;width:28px;height:1px;background:var(--accent);vertical-align:middle;margin-right:12px}
+h1{font:700 clamp(2.4rem,6vw,4rem)/1.05 var(--sans);letter-spacing:-.03em;margin-bottom:16px}
+h1 em{font:italic 400 1.08em var(--serif);color:var(--accent)}
+.lead{color:var(--muted);max-width:640px;font-size:1.05rem;margin-bottom:26px}
+.back{display:inline-block;font:600 .88rem var(--sans);color:var(--accent);margin-bottom:22px}
+.back:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 10px}
+.f{font:500 .8rem var(--mono);letter-spacing:.04em;border:1px solid var(--line);background:var(--card);color:var(--muted);
+  padding:8px 16px;border-radius:999px;cursor:pointer;transition:all .2s}
+.f:hover{border-color:var(--accent);color:var(--accent)}
+.f.on{background:var(--accent);border-color:var(--accent);color:var(--onacc)}
+
+/* Group headings */
+.gh{margin:50px 0 22px}
+.gh h2{font:700 1.6rem/1.2 var(--sans);letter-spacing:-.02em;margin-bottom:6px}
+.gh h2 em{font:italic 400 1.1em var(--serif);color:var(--accent)}
+.gh p{color:var(--muted);font-size:.96rem}
+
+/* Cards */
+.piece{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;margin-bottom:14px;
+  background-image:radial-gradient(420px 160px at 100% 0%,var(--glow),transparent 70%);transition:border-color .3s}
+.piece:hover,.piece:target{border-color:var(--accent)}
+.mini{padding:22px 24px}
+.mini.top{border-color:var(--accent)}
+.ptop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.num{font:500 .75rem var(--mono);color:var(--muted)}
+.tag{font:500 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);
+  border:1px solid var(--accent);padding:4px 10px;border-radius:999px}
+.mini h2{font:600 1.12rem/1.3 var(--sans);margin-bottom:6px}
+.desc{color:var(--muted);font-size:.94rem;margin-bottom:10px}
+.cov{font:400 .8rem/1.6 var(--mono);color:var(--muted);margin:0}
+.cov b{color:var(--accent);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.66rem;margin-right:8px}
+.mact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:14px}
+.rank{font:600 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--onacc);background:var(--accent);padding:5px 11px;border-radius:999px}
+.lk{font:600 .85rem var(--sans);color:var(--accent)}
+.lk:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.mini{padding:20px 18px}}
+
+.cta{margin:50px 0 10px;text-align:center}
+.btn{display:inline-flex;font:600 .92rem var(--sans);padding:13px 24px;border-radius:12px;border:1.5px solid var(--accent);
+  background:var(--accent);color:var(--onacc);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px var(--glow),0 0 0 4px var(--glow)}
+footer{margin-top:40px;padding:34px 0 44px;border-top:1px solid var(--line);color:var(--muted);font:500 .78rem var(--mono);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html#top">RAMISA<span>.</span>ANJUM</a>
+    <div class="links">
+      <a class="hide-s" href="index.html#about">About</a>
+      <a class="hide-s" href="index.html#experience">Experience</a>
+      <a class="hide-s" href="tutorials.html">Tutorials</a>
+      <a class="hide-s" href="index.html#contact">Contact</a>
+      <button class="tbtn" id="theme">&#9728; Light</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<div class="head">
+  <a class="back" href="index.html#work">&larr; Back to portfolio</a>
+  <div class="scene">Writing samples</div>
+  <h1>Pages I <em>wrote</em></h1>
+  <p class="lead">Case studies, product pages, service pages, landing pages, SaaS guides and finance explainers, written for software and technology brands. Each card links to the full article.</p>
+  <div class="filters" id="filters">
+    <button class="f on" data-f="all">All</button>
+    <button class="f" data-f="case">Case studies</button>
+    <button class="f" data-f="product">Product pages</button>
+    <button class="f" data-f="service">Service pages</button>
+    <button class="f" data-f="landing">Landing pages</button>
+    <button class="f" data-f="tech">Tech &amp; SaaS</button>
+    <button class="f" data-f="finance">Finance &amp; business</button>
+    <button class="f" data-f="tutorials">Tutorials</button>
+  </div>
+</div>
+
+<!-- ============ GROUP: CASE STUDIES ============ -->
+<div class="gh rv" data-cat="case">
+  <h2>Case <em>studies</em></h2>
+  <p>Client success stories that turn project data into clear challenge, solution and outcome narratives.</p>
+</div>
+
+<article class="piece mini rv" id="numberskills" data-cat="case">
+  <div class="ptop"><span class="num">01</span><span class="tag">Case study</span></div>
+  <h2>Case Study of Numberskills</h2>
+  <p class="desc">A European Power BI consultancy overcame a resource shortage and grew through an offshore developer partnership.</p>
+  <p class="cov"><b>Covers</b>challenge · solution · implementation process · outcome · technologies used</p>
+</article>
+
+<article class="piece mini rv" id="goava" data-cat="case">
+  <div class="ptop"><span class="num">02</span><span class="tag">Case study</span></div>
+  <h2>Case Study of Goava</h2>
+  <p class="desc">A Stockholm sales-intelligence company opened a development center in Bangladesh after resource shortages elsewhere.</p>
+  <p class="cov"><b>Covers</b>company snapshot · challenges · operational roadmap · results · client feedback</p>
+</article>
+
+<!-- ============ GROUP: PRODUCT PAGES ============ -->
+<div class="gh rv" data-cat="product">
+  <h2>Product <em>pages</em></h2>
+  <p>Feature-led pages that explain what a software product does and who it helps.</p>
+</div>
+
+<article class="piece mini rv" id="huduri-tasks" data-cat="product">
+  <div class="ptop"><span class="num">03</span><span class="tag">Product page</span></div>
+  <h2>Best Task Management Software to Automate Workflows</h2>
+  <p class="desc">A feature-led page explaining how Huduri's task, check-in and reporting tools work for HR teams and team leads.</p>
+  <p class="cov"><b>Covers</b>team task management · task creation · performance reports · check-in and check-out · client list integration</p>
+</article>
+
+<article class="piece mini rv" id="huduri-expense" data-cat="product">
+  <div class="ptop"><span class="num">04</span><span class="tag">Product page</span></div>
+  <h2>Intuitive Expense Management Software For Smart Budgeting</h2>
+  <p class="desc">A compact product page covering expense claims, categories and reports inside Huduri.</p>
+  <p class="cov"><b>Covers</b>claiming expenses · claim categories · expense reports</p>
+</article>
+
+<!-- ============ GROUP: SERVICE PAGES ============ -->
+<div class="gh rv" data-cat="service">
+  <h2>Service <em>pages</em></h2>
+  <p>Agency service pages that lay out the offer, the process and the promise in a clear structure.</p>
+</div>
+
+<article class="piece mini rv" id="gft-marketing" data-cat="service">
+  <div class="ptop"><span class="num">05</span><span class="tag">Service page</span></div>
+  <h2>Empowering Businesses with the Best Digital Marketing Services</h2>
+  <p class="desc">A service page for Green Feather Technologies' digital marketing offer, from PPC and SEO to a step-by-step client process.</p>
+  <p class="cov"><b>Covers</b>six marketing services · why choose GFT · consultation, competitor analysis and strategy process</p>
+</article>
+
+<article class="piece mini rv" id="gft-services" data-cat="service">
+  <div class="ptop"><span class="num">06</span><span class="tag">Service page</span></div>
+  <h2>We Stand Out Through Our Unique Strategy</h2>
+  <p class="desc">An overview page presenting six service lines and a three-stage service framework for Green Feather Technologies.</p>
+  <p class="cov"><b>Covers</b>six service lines · service framework · promises · call to action</p>
+</article>
+
+<!-- ============ GROUP: LANDING PAGES ============ -->
+<div class="gh rv" data-cat="landing">
+  <h2>Landing <em>pages</em></h2>
+  <p>Long-form conversion pages built around one offer, from the tech stack to the hiring process.</p>
+</div>
+
+<article class="piece mini rv" id="vivasoft-hire" data-cat="landing">
+  <div class="ptop"><span class="num">07</span><span class="tag">Landing page</span></div>
+  <h2>Hire Asian Developers For Next-Gen Solutions</h2>
+  <p class="desc">A long-form landing page for Vivasoft's developer hiring service, covering tech stacks, hiring risks and the recruitment process.</p>
+  <p class="cov"><b>Covers</b>six tech stacks · how to hire · why choose · time zone, culture and legal considerations · recruitment support</p>
+</article>
+
+<!-- ============ GROUP: TECH & SAAS ============ -->
+<div class="gh rv" data-cat="tech">
+  <h2>Tech &amp; <em>SaaS</em></h2>
+  <p>Software roundups, product comparisons and how-to guides for SaaS, HR-tech and IT service brands.</p>
+</div>
+
+<article class="piece mini top rv" id="cleaning-accounting" data-cat="tech">
+  <div class="ptop"><span class="num">08</span><span class="tag">SaaS comparison</span></div>
+  <h2>Best Accounting Software for Cleaning Businesses</h2>
+  <p class="desc">A software comparison for cleaning-business owners, from accounting pain points to a five-tool comparison table.</p>
+  <p class="cov"><b>Covers</b>accounting challenges · key features · feature walkthrough · 5-tool comparison</p>
+  <div class="mact">
+    <span class="rank">Ranked #1 on Google</span>
+    <a class="lk" href="https://financfy.com/blog/best-accounting-software-for-cleaning-businesses/" target="_blank" rel="noopener">Read the live article &#8599;</a>
+  </div>
+</article>
+
+<article class="piece mini top rv" id="inventory-bd" data-cat="tech">
+  <div class="ptop"><span class="num">09</span><span class="tag">SaaS roundup</span></div>
+  <h2>Top 10 Inventory Management Software In Bangladesh</h2>
+  <p class="desc">A top-10 roundup with features, pricing and pros and cons for each tool, written for Bangladeshi SMEs and e-commerce sellers.</p>
+  <p class="cov"><b>Covers</b>key features · why it matters in Bangladesh · 10 tools with pricing · how to choose · FAQs</p>
+  <div class="mact">
+    <span class="rank">Ranked #1 on Google</span>
+    <a class="lk" href="https://financfy.com/blog/inventory-management-software-in-bangladesh/" target="_blank" rel="noopener">Read the live article &#8599;</a>
+  </div>
+</article>
+
+<article class="piece mini top rv" id="hr-software-bd" data-cat="tech">
+  <div class="ptop"><span class="num">10</span><span class="tag">SaaS roundup</span></div>
+  <h2>Best HR Software</h2>
+  <p class="desc">A Bangladesh-focused roundup of local and international HR and payroll tools, with feature tables and an implementation guide.</p>
+  <p class="cov"><b>Covers</b>HR and payroll features · local vs international tools · implementation steps · future trends · FAQs</p>
+  <div class="mact">
+    <span class="rank">Ranked #2 on Google</span>
+    <a class="lk" href="https://mypihr.com/best-hr-software-companies-in-bangladesh/" target="_blank" rel="noopener">Read the live article &#8599;</a>
+  </div>
+</article>
+
+<article class="piece mini rv" id="hr-small-business" data-cat="tech">
+  <div class="ptop"><span class="num">11</span><span class="tag">SaaS roundup</span></div>
+  <h2>Best HR Software for Small Business: Top 10 Picks and Insights</h2>
+  <p class="desc">A top-10 buyer's guide for small businesses, with a comparison table plus pros, cons and pricing for each tool.</p>
+  <p class="cov"><b>Covers</b>top 10 comparison · pros and cons · why small businesses need HR software · how to choose</p>
+</article>
+
+<article class="piece mini rv" id="hr-bahrain" data-cat="tech">
+  <div class="ptop"><span class="num">12</span><span class="tag">SaaS guide</span></div>
+  <h2>Best HR Software in Bahrain</h2>
+  <p class="desc">A location-focused guide covering Bahrain labor-law compliance, payroll, bilingual support, security and pricing plans.</p>
+  <p class="cov"><b>Covers</b>GOSI and LMRA compliance · payroll · Arabic and English support · security · pricing · FAQs</p>
+</article>
+
+<article class="piece mini rv" id="hr-automation" data-cat="tech">
+  <div class="ptop"><span class="num">13</span><span class="tag">Explainer</span></div>
+  <h2>HR Automation: Best Practices, Trends &amp; Benefits</h2>
+  <p class="desc">An explainer on how HR automation works, what to automate first and how to choose the right tools.</p>
+  <p class="cov"><b>Covers</b>best practices · latest trends · benefits · essential features · challenges</p>
+</article>
+
+<article class="piece mini rv" id="offshore-dev" data-cat="tech">
+  <div class="ptop"><span class="num">14</span><span class="tag">Tech guide</span></div>
+  <h2>Offshore Mobile App Development</h2>
+  <p class="desc">A long-form guide to outsourcing app development, from cost savings and partner selection to risks and best practices.</p>
+  <p class="cov"><b>Covers</b>cost savings · global talent · choosing a partner · agile vs waterfall · security and legal risks · testing</p>
+</article>
+
+<article class="piece mini rv" id="va-use" data-cat="tech">
+  <div class="ptop"><span class="num">15</span><span class="tag">How-to guide</span></div>
+  <h2>How To Use A Virtual Assistant</h2>
+  <p class="desc">A step-by-step guide for business owners on hiring, onboarding and working with a virtual assistant.</p>
+  <p class="cov"><b>Covers</b>assessing needs · hiring · onboarding · productivity · challenges · performance reviews</p>
+</article>
+
+<article class="piece mini rv" id="va-pinterest" data-cat="tech">
+  <div class="ptop"><span class="num">16</span><span class="tag">How-to guide</span></div>
+  <h2>How to Become a Virtual Assistant for Pinterest</h2>
+  <p class="desc">A career guide for aspiring Pinterest virtual assistants, from skills and tools to setting up a business and finding clients.</p>
+  <p class="cov"><b>Covers</b>role and skills · tools and courses · portfolio · business setup · finding clients</p>
+</article>
+
+<article class="piece mini rv" id="va-hours" data-cat="tech">
+  <div class="ptop"><span class="num">17</span><span class="tag">Tools guide</span></div>
+  <h2>How to Track Virtual Assistant Hours</h2>
+  <p class="desc">A guide comparing manual tracking with 15 time-tracking tools, plus best practices and payroll integration.</p>
+  <p class="cov"><b>Covers</b>manual vs tool tracking · 15-tool table · choosing a tool · best practices · payroll sync</p>
+</article>
+
+<!-- ============ GROUP: FINANCE, ACCOUNTING & BUSINESS ============ -->
+<div class="gh rv" data-cat="finance">
+  <h2>Finance, accounting <em>&amp; business</em></h2>
+  <p>Explainers and how-to guides on accounting, payroll documents, small-business management and trade finance.</p>
+</div>
+
+<article class="piece mini rv" id="balance-sheet" data-cat="finance">
+  <div class="ptop"><span class="num">18</span><span class="tag">Explainer</span></div>
+  <h2>Balance Sheet</h2>
+  <p class="desc">A complete guide to the balance sheet, with a worked example, ratio analysis and red flags.</p>
+  <p class="cov"><b>Covers</b>components · accounting equation · formats · key ratios · red flags · GAAP vs IFRS · limitations</p>
+</article>
+
+<article class="piece mini rv" id="benefits-bahrain" data-cat="finance">
+  <div class="ptop"><span class="num">19</span><span class="tag">Guide</span></div>
+  <h2>Employee Benefits in Bahrain</h2>
+  <p class="desc">A guide to mandatory and supplemental employee benefits, leave and social insurance rules in Bahrain, including for expatriates.</p>
+  <p class="cov"><b>Covers</b>mandatory benefits · leave types · social insurance · expatriate rules · taxation · HR software</p>
+</article>
+
+<article class="piece mini rv" id="manage-expenses" data-cat="finance">
+  <div class="ptop"><span class="num">20</span><span class="tag">How-to guide</span></div>
+  <h2>How To Manage Expenses for Small Businesses: A Comprehensive Guide</h2>
+  <p class="desc">A step-by-step guide to understanding, tracking and cutting business expenses.</p>
+  <p class="cov"><b>Covers</b>expense types · setting up a system · budgeting · tracking · cost control · forecasting</p>
+</article>
+
+<article class="piece mini rv" id="manage-employees" data-cat="finance">
+  <div class="ptop"><span class="num">21</span><span class="tag">How-to guide</span></div>
+  <h2>How to Manage Employees in a Small Business</h2>
+  <p class="desc">A practical guide to managing and retaining staff, from clear roles and feedback to pay and HR tools.</p>
+  <p class="cov"><b>Covers</b>roles and expectations · open communication · SMART goals · compensation · retention · HR software</p>
+</article>
+
+<article class="piece mini rv" id="cash-management" data-cat="finance">
+  <div class="ptop"><span class="num">22</span><span class="tag">Explainer</span></div>
+  <h2>Why Is Cash Management Important To A Small Business</h2>
+  <p class="desc">An explainer on cash management, its benefits, common challenges and strategies that work for small businesses.</p>
+  <p class="cov"><b>Covers</b>key components and metrics · benefits · challenges · forecasting · tools</p>
+</article>
+
+<article class="piece mini rv" id="salary-slip" data-cat="finance">
+  <div class="ptop"><span class="num">23</span><span class="tag">Template guide</span></div>
+  <h2>Salary Slip Format in Bangladesh</h2>
+  <p class="desc">A guide to salary slip components and calculations in Bangladesh, with editable templates.</p>
+  <p class="cov"><b>Covers</b>earnings and deductions · gross vs net formulas · templates · creating a slip manually or with software</p>
+</article>
+
+<article class="piece mini rv" id="letter-of-credit" data-cat="finance">
+  <div class="ptop"><span class="num">24</span><span class="tag">Guide</span></div>
+  <h2>Types of Letter of Credit in Bangladesh</h2>
+  <p class="desc">A guide to letter of credit types, documents and process, and the challenges Bangladeshi traders face.</p>
+  <p class="cov"><b>Covers</b>LC components · seven LC types · documentation and steps · regulatory challenges · FAQs</p>
+</article>
+
+<article class="piece mini rv" id="salary-certificate" data-cat="finance">
+  <div class="ptop"><span class="num">25</span><span class="tag">Template guide</span></div>
+  <h2>Salary Certificate Format in Bangladesh</h2>
+  <p class="desc">A guide to what a salary certificate must include, where it is used and mistakes to avoid, with three templates.</p>
+  <p class="cov"><b>Covers</b>key elements · common uses · mistakes to avoid · certificate vs salary slip · templates</p>
+</article>
+
+<!-- ============ GROUP: EXCEL TUTORIALS ============ -->
+<div class="gh rv" data-cat="tutorials">
+  <h2>Excel <em>tutorials</em></h2>
+  <p>Step-by-step spreadsheet guides published on Excel Insider, written from keyword briefs and technically reviewed before publication.</p>
+</div>
+
+<article class="piece mini top rv" id="excel-tutorials" data-cat="tutorials">
+  <div class="ptop"><span class="num">26</span><span class="tag">Tutorials</span></div>
+  <h2>Excel Insider Tutorials: 39 Published Articles</h2>
+  <p class="desc">Excel, VBA, Power Query and Google Sheets tutorials on time calculations, text and case, barcodes, duplicates, SUMPRODUCT and exporting to PDF and PowerPoint.</p>
+  <p class="cov"><b>Covers</b>6 topics · multi-method guides · formulas, Power Query and VBA · live on excelinsider.com</p>
+  <div class="mact">
+    <a class="lk" href="tutorials.html">Browse all 39 tutorials &rarr;</a>
+    <a class="lk" href="https://excelinsider.com/author/ramisa-anjum/" target="_blank" rel="noopener">Author page on Excel Insider &#8599;</a>
+  </div>
+</article>
+
+<div class="cta"><a class="btn" href="index.html#contact">Work with me</a></div>
+
+</main>
+
+<footer class="wrap">
+  <span>&copy; 2026 Ramisa Anjum</span>
+  <a href="index.html#top">Back to top of portfolio</a>
+</footer>
+
+<script>
+// ---------- FULL-ARTICLE LINKS: paste one link per piece, leave "" to show no button ----------
+// Google Doc share link (set to "Anyone with the link can view") -> shows "View in Google Docs" + "Download PDF".
+// Any other link (live page, Drive file) -> shows one "Read full article" button.
+const DOCS = {
+  "numberskills":"https://docs.google.com/document/d/1RAOW-bmcyr-q0nQh8bSbIyiUe1ylOp3SzzANgqZVnG4/edit?usp=sharing",
+  "goava":"https://docs.google.com/document/d/17_x4nfB9kGFciMCQ-4FtrK2VxKb9XK7-BYNwoPC0C84/edit?usp=drive_link",
+  "huduri-tasks":"https://docs.google.com/document/d/1cRTK30Kny5GykLO_8F27lUjiMLF_SNVexZhbXywPhfo/edit?usp=sharing",
+  "huduri-expense":"https://docs.google.com/document/d/1P0pW4yePs0vOL_zrjIpdKJZTtg57n7ew_XHn3Z2QGec/edit?usp=drive_link",
+  "gft-marketing":"https://docs.google.com/document/d/1NBHiyE3Sc5s72IK3eJV5mTZEYrvS8d0-YoAjfmIxzms/edit?usp=drive_link",
+  "gft-services":"https://docs.google.com/document/d/1SHqkYs_OwLWJcNaoU-1pnkvi0zCS9BcX73RHEewLg2U/edit?usp=drive_link",
+  "vivasoft-hire":"https://docs.google.com/document/d/1Y3r7YJVlGd_9soVjme-5NGfVhHmuw7NwdbObVq1UPvw/edit?usp=drive_link",
+  "hr-software-bd":"",          
+  "hr-small-business":"https://docs.google.com/document/d/1tSgzOjmhN-SsCafLlLUuLF6SdO5rdgPD9O2TRXP-SME/edit?usp=drive_link",
+  "hr-bahrain":"https://docs.google.com/document/d/1GZy0TQK8Wt3Y6u6iJurtiTo5S9IuRcK2dyb5kFZuULU/edit?usp=drive_link",
+  "hr-automation":"https://docs.google.com/document/d/1SEuAWV4jEWNet7wyFV3Upi2_tzMcyb19Ceppmp7oXcU/edit?usp=drive_link",
+  "offshore-dev":"https://docs.google.com/document/d/1tX6u2UcZrW7YfkXrcWRiJo-CPXgO8JSbqshmqOnpwKE/edit?usp=drive_link",
+  "va-use":"https://docs.google.com/document/d/1280rJryV55gp4CrKspZBEzqNZJ-4TyWLhM12a7ZbfKE/edit?usp=drive_link",
+  "va-pinterest":"https://docs.google.com/document/d/1QxrnLx9cZeTFjWQU--xgtuD3UgTZlqGl6YBGbL32EQw/edit?usp=sharing",
+  "va-hours":"https://docs.google.com/document/d/1kB2h460THOM0wr1mv-cAAvcAditD5QYfZDbTYDRGkS8/edit?usp=sharing",
+  "balance-sheet":"https://docs.google.com/document/d/1USEJb1lmj89XmkxHbzJqL137Kf2XF28tIPg7xBW7jGU/edit?usp=drive_link",
+  "benefits-bahrain":"https://docs.google.com/document/d/1k6ywBqSJuH5E_e4WGXYiWgp-4RuRQx9LS6AwGfaqnVA/edit?usp=drive_link",
+  "manage-expenses":"https://docs.google.com/document/d/1oMztUW9iukq4boBJRFuVCU599UcX9SCCs6L9rPPomt8/edit?usp=drive_link",
+  "manage-employees":"https://docs.google.com/document/d/1spFt2h2Qh9B13WRCyby5p-LfFMjOpKNISapQGILgRTc/edit?usp=drive_link",
+  "cash-management":"https://docs.google.com/document/d/1bv8Yg-S_2pZETR7jkYg-AYx5n3eb2Q0VtVedOuWtaqk/edit?usp=drive_link",
+  "salary-slip":"https://docs.google.com/document/d/1r07o9mDzexU9X0JGlH7zvuMl1Wq-RtLInVvZrSMWzAQ/edit?usp=drive_link",
+  "letter-of-credit":"https://docs.google.com/document/d/1vO2Bb9Ko1iAyX0BBKrmkDkzVBed2lUPVMjvxk316cKw/edit?usp=drive_link",
+  "salary-certificate":"https://docs.google.com/document/d/1jC82ETBdi5UZf4ryUUEShA2dxUxlhQotzNJ3N8OwS8U/edit?usp=drive_link"
+};
+Object.keys(DOCS).forEach(id=>{
+  const url=DOCS[id], card=document.getElementById(id);
+  if(!url||!card) return;
+  const m=url.match(/docs\.google\.com\/document\/d\/([\w-]+)/);
+  const row=document.createElement('div'); row.className='mact';
+  if(m){
+    const base='https://docs.google.com/document/d/'+m[1];
+    row.innerHTML='<a class="lk" href="'+base+'/edit" target="_blank" rel="noopener">View in Google Docs &#8599;</a>'+
+                  '<a class="lk" href="'+base+'/export?format=pdf" target="_blank" rel="noopener">Download PDF &darr;</a>';
+  }else{
+    row.innerHTML='<a class="lk" href="'+url+'" target="_blank" rel="noopener">Read full article &#8599;</a>';
+  }
+  card.appendChild(row);
+});
+
+// ---------- theme (shared with index.html) ----------
+const root=document.documentElement, tb=document.getElementById('theme');
+try{const s=localStorage.getItem('theme'); if(s) root.dataset.theme=s;}catch(e){}
+function label(){tb.innerHTML = root.dataset.theme==='dark' ? '&#9728; Light' : '&#9790; Dark';}
+label();
+tb.onclick=()=>{root.dataset.theme = root.dataset.theme==='dark'?'light':'dark'; label();
+  try{localStorage.setItem('theme',root.dataset.theme);}catch(e){}};
+
+// ---------- filters ----------
+const items=[...document.querySelectorAll('.piece, .gh')], btns=[...document.querySelectorAll('.f')];
+function setFilter(f){
+  btns.forEach(b=>b.classList.toggle('on',b.dataset.f===f));
+  items.forEach(p=>{p.hidden = !(f==='all'||p.dataset.cat===f);});
+}
+btns.forEach(b=>b.onclick=()=>setFilter(b.dataset.f));
+
+// ---------- open a piece from a link like writing.html#numberskills ----------
+function openHash(){
+  const id=location.hash.slice(1); if(!id) return;
+  const el=document.getElementById(id);
+  if(el&&el.classList.contains('piece')){
+    setFilter('all'); el.classList.add('in');
+    setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'center'}),60);
+  }
+}
+addEventListener('hashchange',openHash); openHash();
+
+// ---------- reveal on scroll ----------
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
